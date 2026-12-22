@@ -1287,6 +1287,38 @@ body[data-page=profile] .scene-profile{opacity:1}
 .profile-notifications{display:grid;margin:10px 0}.profile-notification{display:flex;align-items:center;justify-content:space-between;gap:15px;text-align:left;min-height:58px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.35}.profile-toggle{display:flex;align-items:center;width:42px;height:25px;padding:3px;flex:0 0 42px;border-radius:15px;background:var(--line);transition:background .15s}.profile-toggle i{display:block;width:19px;height:19px;background:var(--muted);border-radius:50%;transition:transform .15s}.profile-toggle.on{background:var(--accent)}.profile-toggle.on i{background:var(--ink);transform:translateX(17px)}
 @media(max-width:355px){.profile-hero{padding:14px 12px}.profile-avatar{flex-basis:54px;height:54px;font-size:25px}.profile-hero-top{gap:10px}.profile-identity h2{font-size:24px}.phone .profile-panel{padding:12px 11px 6px}.profile-link{gap:6px}.profile-link-icon{flex-basis:27px;height:27px}.profile-link-name,.profile-link-value{font-size:11px}.profile-data dt,.profile-data dd{font-size:11px}.profile-rates span{font-size:10px}}
 .profile-only-controls{display:flex;justify-content:flex-end;width:100%}.controls .profile-only-button{flex:0 0 auto;min-width:145px;padding:7px 14px;font-size:12px;white-space:nowrap}@media(max-width:480px){.controls .profile-only-button{flex:0 0 auto;min-width:145px;font-size:12px}}
+
+/* Compact explanatory actions; the touch targets do not add height to the first screen. */
+.home-card.standalone-card{position:relative}
+.home-info{width:36px;height:36px;min-width:36px;display:grid;place-items:center;border:0;border-radius:50%;background:transparent;color:#edcc83;font:700 13px/1 Georgia,serif;padding:0;cursor:pointer;position:relative}
+.home-info:before{content:"";position:absolute;width:18px;height:18px;border:1px solid currentColor;border-radius:50%;opacity:.85}
+.home-info:focus-visible{outline:2px solid #ffd47c;outline-offset:1px}
+.home-card-info{position:absolute;z-index:3;top:3px;right:5px;background:#25143db8}
+.home-card .membership>.row:first-child .card-tag{margin-right:35px}
+.home-level-header{gap:4px}.home-level-info{flex:0 0 32px;width:32px;min-width:32px;height:36px}
+.info-sheet{margin-top:16px;padding:17px;border-radius:15px;background:linear-gradient(125deg,#4b2862,#26162f);border:1px solid #c39b6380;color:#fff4fb}.info-sheet-label{display:block;color:#e3ba70;font-size:10px;font-weight:700;letter-spacing:1.2px}.info-sheet>strong{display:block;margin:4px 0 12px;font-size:28px}.info-sheet-fact{display:flex;align-items:center;justify-content:space-between;padding-top:10px;border-top:1px solid #e8c89d40;font-size:13px}.info-sheet-fact b{font-size:23px;color:#f8cc76}
+@media(max-width:355px){.home-level-header{gap:2px}.home-level-info{width:28px;min-width:28px;flex-basis:28px}.home-level-link{padding-inline:4px}}
+
+/* Keep the explanatory action in the existing foot row. */
+.expiry-editorial-foot .expiry-more{white-space:nowrap;min-width:52px;min-height:16px;text-align:right;flex-shrink:0}
+.expiry-editorial-foot>span{min-width:0;line-height:1.15}
+@media(max-width:355px){.expiry-editorial-foot .expiry-more{min-width:47px;font-size:10px}.expiry-editorial-foot>span{font-size:9px;white-space:nowrap}}
+
+.service-before{margin:12px 0;padding:13px;border:1px solid #b68b55a0;border-radius:12px;background:#30213f}.service-before strong{color:#f7d399;font-size:14px}.service-before p{margin:6px 0 0;color:#e5d6ef;font-size:13px;line-height:1.45}.service-ticket{margin:14px 0;padding:19px;border-radius:16px;background:linear-gradient(130deg,#654270,#24182f);border:1px solid #d5ab72a0;display:grid;gap:8px;color:#f9f1fb}.service-ticket-label{font-size:10px;letter-spacing:1px;color:#f3c984;font-weight:700}.service-ticket>strong{font-size:24px;line-height:1.15}.service-ticket>span:not(.service-ticket-label){color:#e4d4ed;font-size:13px}.service-ticket-code{margin-top:12px;padding:12px;border-radius:10px;background:#1a1025b8;display:flex;justify-content:space-between;align-items:center;gap:8px}.service-ticket-code small{color:#cdbad8;font-size:11px}.service-ticket-code b{color:#f4cd88;font-size:16px}.service-how{display:grid;gap:6px}.service-how h3{margin:10px 0 4px;font-size:16px}.service-how>div{display:flex;align-items:start;gap:10px}.service-how>div>span{display:grid;place-items:center;flex:0 0 24px;height:24px;border-radius:50%;border:1px solid #d1aa7090;color:#e8c287;font-size:12px}.service-how p{margin:2px 0 8px;font-size:13px}.service-list{display:grid;gap:8px}.service-list-item{display:flex;align-items:center;gap:10px;width:100%;padding:12px;background:#281a38;border:1px solid #79589a80;border-radius:12px;text-align:left;color:#fff}.service-list-item>span:nth-child(2){display:grid;gap:3px;flex:1}.service-list-item small{font-size:11px;color:#cbbbd5}.service-list-item>b{font-size:21px;color:#e3c180}.service-list-icon{color:#f4c679;font-size:22px}.service-shortcut{width:100%;text-align:center}
+
+.quest-meta{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:6px 0}.quest-status,.quest-period{font-size:10px;line-height:1.2;font-weight:650;border-radius:20px;padding:3px 7px}.quest-status{color:#f7d999;background:#6c4a2d70;border:1px solid #d5ab6355}.quest-status.done{color:#cae7c7;background:#335a3c70;border-color:#a6d4ad55}.quest-period{color:#d9c8e5;background:#ffffff0d}.quest-terms{padding:14px}.quest-terms h2{font-size:16px;margin:0 0 6px}.quest-term-row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:12px}.quest-term-row span{color:var(--muted);flex:0 0 67px}.quest-term-row strong{text-align:right;font-size:12px;line-height:1.35}.quest-terms p{font-size:12px;line-height:1.4;margin:10px 0 0}.quest-terms .note{font-size:11px;color:var(--muted)}
+
+/* Icon belongs to the card itself, not to the adjacent silhouette. */
+.home-screen .standalone-card .home-card-info{left:calc(71% - 39px);right:auto;top:3px;z-index:3}
+@media(max-width:355px){.home-screen .standalone-card .home-card-info{left:calc(72% - 39px)}}
+/* One continuous page backdrop: no second photo inside the quests heading. */
+body[data-page="quests"] .phone .game-hero{background:linear-gradient(110deg,rgba(33,18,46,.86),rgba(36,20,48,.66));box-shadow:0 12px 30px #12071c45}
+body[data-page="quests"] .phone .game-hero:after{background:linear-gradient(0deg,#24133359,transparent 58%)}
+
+/* Long discount label must fit within the card, including compact phones. */
+.membership .card-pct small{white-space:normal;line-height:1.15;max-width:135px;text-wrap:balance}
+.home-screen .standalone-card .membership .card-pct small{white-space:normal;max-width:110px;line-height:1.13;text-wrap:balance}
+@media(max-width:355px){.home-screen .standalone-card .membership .card-pct small{max-width:96px;font-size:8px;line-height:1.1}}
 </style></head><body data-mode="author" data-page="home"><header class="preview-tools"><div class="preview-title">B&V · Мобильный прототип</div><div class="controls profile-only-controls"><button class="demo profile-only-button" data-action="demo" aria-label="Выбрать демо-гостя">Выбрать профиль</button></div></header><div class="phone" id="phone"><div class="club-backdrop" aria-hidden="true"><div class="club-scene scene-home"></div><div class="club-scene scene-cards"></div><div class="club-scene scene-levels"></div><div class="club-scene scene-cash"></div><div class="club-scene scene-privileges"></div><div class="club-scene scene-spend"></div><div class="club-scene scene-rules"></div><div class="club-scene scene-quests"></div><div class="club-scene scene-profile"></div></div><header class="app-header" id="header"></header><main class="body-scroll" id="content"></main><nav class="bottom-nav" id="nav" aria-label="Навигация"></nav><div class="sheet-back" id="sheetBack"><section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle"></section></div></div><div class="app-shell-note">Мобильная версия · 430 px / полноэкранный режим на телефоне · демонстрационные данные</div><script>const cards=[
  {ru:"Привилегия",en:"PRIVILEGE",pct:0,bg:"linear-gradient(125deg,#4c4a49,#7c7976,#343332)",ink:"#fff"},
  {ru:"Премиум",en:"PREMIUM",pct:4,bg:"linear-gradient(125deg,#665648,#9c856e,#514639)",ink:"#fff"},
@@ -1367,7 +1399,7 @@ const row=(a,b)=>`<div class="row"><div class="col">${a}</div>${b}</div>`;
 const title=(t,p="")=>`<h1 class="screen-title">${t}</h1>${p?`<p class="day-label">${p}</p>`:""}`;
 function cardVisual(v,personal=false,mini=false,clickable=false){
  const el=clickable?"button":"div";
- return `<${el} class="membership ${mini?"card-mini":""}" ${clickable?'data-action="electronic" aria-label="Открыть электронную клубную карту"':""} style="${cardStyle(v)}"><div class="row"><span class="card-brand">B&V</span><span class="card-tag">MEMBERS CLUB</span></div><div><div class="card-tag">Клубная карта · уровень ${cards.indexOf(v)+1}</div><div class="card-name">${v.en}</div></div><div class="row card-bottom"><div><div class="card-tag">${personal?g().name:"Статус карты"}</div><span class="card-num">${personal?"•••• "+g().no:(cards.indexOf(v)<g().card?"Уже пройден":"Будущая карта")}</span></div><div class="card-pct">${v.pct}%<small>Постоянная скидка</small></div></div></${el}>`
+ return `<${el} class="membership ${mini?"card-mini":""}" ${clickable?'data-action="electronic" aria-label="Открыть электронную клубную карту"':""} style="${cardStyle(v)}"><div class="row"><span class="card-brand">B&V</span><span class="card-tag">MEMBERS CLUB</span></div><div><div class="card-tag">Клубная карта · уровень ${cards.indexOf(v)+1}</div><div class="card-name">${v.en}</div></div><div class="row card-bottom"><div><div class="card-tag">${personal?g().name:"Статус карты"}</div><span class="card-num">${personal?"•••• "+g().no:(cards.indexOf(v)<g().card?"Уже пройден":"Будущая карта")}</span></div><div class="card-pct">${v.pct}%<small>Скидка на бар, ресторан и паровые коктейли</small></div></div></${el}>`
 }
 function cardProgress(withSteps=true){let next=cards[g().card+1];return `<div class="progress-item status-progress"><div class="row"><strong>Ваш статус: ${c().en}</strong><span class="caption">${g().card+1} из 8</span></div>${withSteps?milestones(cards,g().card,"cards"):""}<div class="row"><span class="caption">${next?"Следующая карта":"Максимальный статус"}</span><span class="remaining">${next?next.en+" · "+next.pct+"% скидка":"GOLD достигнут"}</span></div></div>`}
 function levelProgress(withSteps=true){let next=levels[g().level+1];return `<div class="progress-item status-progress"><div class="row"><strong>Ваш уровень: ${l().name}</strong><span class="caption">${g().level+1} из 8</span></div>${withSteps?milestones(levels,g().level,"levels"):""}<div class="row"><span class="caption">${next?"Следующий уровень":"Максимальный уровень"}</span><span class="remaining">${next?next.name+" · "+next.pct+"% кэшбэк":"XXXL достигнут"}</span></div></div>`}
@@ -1404,7 +1436,7 @@ function alert(clickable=true){
  <div class="expiry-editorial-days">${expiryDayDial()}</div>
  <div class="expiry-editorial-loss"><span class="expiry-editorial-loss-label">Сгорит</span><strong class="expiry-editorial-amount">${balance(expiryLoss())}</strong><div class="expiry-editorial-percent"><b>25%</b> <span>от начального баланса</span></div></div>
  </div>
- <div class="expiry-editorial-foot"><span>Если не будет нового визита</span>${clickable?goButton("Подробнее","cash","expiry-more"):""}</div>
+ <div class="expiry-editorial-foot"><span>Если не будет нового визита</span>${button("Условия","explain-expiry","expiry-more",'aria-label="Условия сгорания кэшбэка"')}</div>
  ${goButton('Потратить кэшбэк <span aria-hidden="true">→</span>',"spend","spend-cta",'aria-label="Потратить кэшбэк"')}
  </section>`
 }
@@ -1423,7 +1455,7 @@ function cashHero(primary=false){
 }
 function levelTile(){let next=levels[g().level+1];return `<button class="summary-tile" data-action="go" data-page="levels"><span class="label">Уровень обслуживания</span><div class="row"><b class="accent">${l().name}</b><span class="caption">›</span></div><small>${next?"Следующий: "+next.name:"Максимальный уровень"}</small></button>`}
 function limitTile(){return `<button class="summary-tile" data-action="go" data-page="cash"><span class="label">Лимит снятия кэшбэка за визит</span><b>${balance(l().limit)}</b><small>На одно посещение</small></button>`}
-function discountTile(){return `<button class="summary-tile" data-action="go" data-page="cards"><span class="label">Постоянная скидка</span><b>${c().pct}%</b><small>Бар · ресторан · кальян</small></button>`}
+function discountTile(){return `<button class="summary-tile" data-action="go" data-page="cards"><span class="label">Скидка на бар, ресторан и паровые коктейли</span><b>${c().pct}%</b></button>`}
 function benefits(v=l(),includeDiscount=true){let a=[
  {key:"entry",i:"◉",title:"Бесплатный вход",desc:"Для владельца карты",ok:v.entry,req:"S",detail:"Начиная со второго посещения, бесплатный вход для владельца карты доступен с уровня S."},
  {key:"friends",i:"♧",title:"Друзья бесплатно",desc:v.friends?(v.friends===1?"1 друг":v.friends<=4?v.friends+" друга":v.friends+" друзей")+" бесплатно":"Пока недоступно",ok:v.friends>0,req:"M",detail:v.friends?"На выбранном уровне можно провести бесплатно до "+v.friends+" друзей.":"Привилегия доступна с уровня M."},
@@ -1433,7 +1465,7 @@ function benefits(v=l(),includeDiscount=true){let a=[
  {key:"premium",i:"◆",title:"Премиум-такси",desc:"До дома · до 20 км",ok:v.taxi==="Премиум",req:"XXXL",detail:"Такси премиум-класса до дома в пределах 20 км от клуба доступно на XXXL. Условия отметки «да1» требуют уточнения."},
  {key:"manager",i:"◎",title:"Комфорт-менеджер",desc:"Личный менеджер",ok:v.manager,req:"M",detail:"Личный комфорт-менеджер доступен с уровня M."},
  {key:"cash",i:"◈",title:"Кэшбэк "+v.pct+"%",desc:"Шоу и ресторан",ok:v.pct>0,req:"S",detail:"Начисление кэшбэка через 24 часа после последнего визита. Процент зависит от уровня обслуживания."}
- ];if(includeDiscount)a.push({key:"discount",i:"%",title:"Скидка "+c().pct+"%",desc:"Бар · ресторан · кальян",ok:c().pct>0,req:"PREMIUM",detail:"Размер постоянной скидки определяется типом клубной карты."});return a;}
+ ];if(includeDiscount)a.push({key:"discount",i:"%",title:"Скидка "+c().pct+"%",desc:"Бар · ресторан · кальян",ok:c().pct>0,req:"PREMIUM",detail:"Скидка на бар, ресторан и паровые коктейли определяется типом клубной карты."});return a;}
 function benefitTile(b,idx=g().level){return `<button class="benefit-tile ${b.ok?"":"locked"}" data-action="benefit" data-key="${b.key}" data-level="${idx}">${icon(b.i)}<b>${b.title}</b><small>${b.ok?b.desc:"Доступно: "+b.req}</small></button>`}
 function milestones(array,index,page){return `<div class="milestones">${array.map((v,i)=>`<button class="${i===index?"current":i<index?"past":""}" data-action="from-home" data-page="${page}" data-index="${i}" aria-label="${v.en||v.name}"><i></i><span>${v.name||v.en.slice(0,3)}</span></button>`).join("")}</div>`}
 function nextGains(){let v=levels[g().level+1];if(!v)return "<div class='note'>У вас максимальный уровень обслуживания.</div>";let a=[];if(v.pct>l().pct)a.push(["%","Кэшбэк",l().pct+"% → "+v.pct+"%"]);if(v.friends>l().friends)a.push(["♧","Друзья бесплатно",l().friends+" → "+v.friends]);if(v.limit>l().limit)a.push(["◈","Лимит снятия",short(l().limit)+" → "+short(v.limit)+" ВУ"]);if(v.taxi!==l().taxi)a.push(["▰","Такси",v.taxi+"-класс"]);if(v.vip&&!l().vip)a.push(["◇","VIP без депозита","Доступно"]);if(v.manager&&!l().manager)a.push(["◎","Комфорт-менеджер","Доступно"]);if(v.entry&&!l().entry)a.push(["◉","Бесплатный вход","Доступно"]);return `<div class="row"><div><div class="caption">Следующий уровень</div><div class="value accent">${v.name}</div></div>${chip("Будущие привилегии")}</div>${a.map(x=>detailRow(x[0],x[1],"",x[2])).join("")}`}
@@ -1443,11 +1475,12 @@ function homeLevel(){
  let friends=v.friends===1?"1 друг бесплатно":v.friends<=4?v.friends+" друга бесплатно":v.friends+" друзей бесплатно";
  const shortLabels={entry:"Бесплатный вход",friends,table:"Столы без депозита",vip:"VIP и караоке без депозита",business:"Бизнес-такси",premium:"Премиум-такси",manager:"Комфорт-менеджер"};
  const list=a.map(b=>`<button class="home-perk" data-action="benefit" data-key="${b.key}" data-level="${g().level}">${icon(b.i)}<span>${shortLabels[b.key]||b.title}</span></button>`).join("");
- return `<section class="panel home-service"><div class="home-level-header"><div class="home-level-value">${v.name}</div><div class="home-level-text"><h2>Уровень среднего чека</h2><span>${g().level+1} из 8 · ваш текущий уровень</span></div>${goButton("Все","levels","home-level-link",'aria-label="Все уровни обслуживания"')} </div><div class="level-priv-label">Ваши привилегии</div>${a.length?`<div class="home-perks-grid">${list}</div>`:'<div class="note">На текущем уровне дополнительные привилегии пока не открыты.</div>'}</section>`
+ return `<section class="panel home-service"><div class="home-level-header"><div class="home-level-value">${v.name}</div><div class="home-level-text"><h2>Уровень среднего чека</h2><span>${g().level+1} из 8 · ваш текущий уровень</span></div><button class="home-info home-level-info" data-action="explain-level" aria-label="Что означает уровень среднего чека">i</button>${goButton("Все","levels","home-level-link",'aria-label="Все уровни обслуживания"')} </div><div class="level-priv-label">Ваши привилегии</div>${a.length?`<div class="home-perks-grid">${list}</div>`:'<div class="note">На текущем уровне дополнительные привилегии пока не открыты.</div>'}</section>`
 }
 function homeMemberCard(){
  return `<section class="home-card standalone-card" aria-label="Ваша клубная карта">
  ${cardVisual(c(),true,true,true)}
+ <button class="home-info home-card-info" data-action="explain-card" aria-label="Что означает клубная карта">i</button>
  </section>`
 }
 function cashBalanceSummary(clickable=true){
@@ -1588,7 +1621,7 @@ function home(){
  ${homeClubs()}
  </div>`
 }
-function cardsPage(){let v=cards[state.card],now=state.card===g().card;return title("Клубные карты","Ваша карта, история статусов и постоянная скидка")+
+function cardsPage(){let v=cards[state.card],now=state.card===g().card;return title("Клубные карты","Ваша карта, история статусов и скидка на бар, ресторан и паровые коктейли")+
  `<div class="stack"><div>${cardVisual(v,now,false,now)}<div class="row" style="margin-top:9px"><div><div class="caption">Выбранная карта</div><div class="value">${v.ru}</div></div>${chip(now?"Ваша карта":state.card<g().card?"Пройденный статус":"Будущая карта",now)}</div></div><div><div class="row"><h2 class="section-title">Все 8 карт</h2><span class="caption">Листайте</span></div><div class="swipe-cards" id="cardSwipe" style="margin-top:9px">${cards.map((x,i)=>`<button class="thumb-card ${state.card===i?"selected":""}" data-action="pick-card" data-index="${i}" aria-pressed="${i===state.card}"><div class="mini" style="${cardStyle(x)}"><div class="row"><b>B&V</b><b>${x.pct}%</b></div><strong>${x.en}</strong></div><span class="card-label">${x.ru}</span><small>${i===g().card?"Ваша карта":i<g().card?"Пройден":"Будущая"}</small></button>`).join("")}</div><div class="dots">${cards.map((x,i)=>`<button class="${i===state.card?"selected":""}" data-action="pick-card" data-index="${i}" aria-label="${x.ru}"></button>`).join("")}</div></div>${panel(`<div class="grid-stat" style="margin-top:0"><div><span class="caption">Скидка</span><div class="value accent">${v.pct}%</div></div><div><span class="caption">Статус карты</span><div class="value">${state.card+1} из 8</div></div></div><p class="note">Скидка действует на бар, ресторан и кальян.</p>${state.card>g().card?`<div class="progress-item"><div class="caption">Дополнительная скидка к вашей карте</div><div class="big accent">+${v.pct-c().pct} п.п.</div></div>`:""}`)}${panel(`<h2 class="section-title">Ваш путь в клубе</h2>${cardProgress()}`)}</div>`
 }
 function levelCarousel(){
@@ -1616,15 +1649,27 @@ function offerCard(o){
 function spendPage(){
  let list=offers.filter(o=>state.offerFilter==="Все"||o.category===state.offerFilter);
  return `<div class="spend-heading">${button("‹ Назад","spend-back","spend-back")}<h1 class="screen-title">Потратить кэшбэк</h1><p class="day-label">Выберите предложение клуба</p></div>
- <div class="stack"><section class="panel spend-balance"><div class="row"><div><div class="caption">Ваш баланс</div><div class="big accent">${balance(g().cash)}</div></div>${chip("Демо")}</div><div class="row spend-available"><span class="caption">Доступно к снятию за визит</span><strong>${units(spendAvailable())}</strong></div></section>
+ <div class="stack">${myServices().length?button("Мои услуги · "+myServices().length,"service-list","btn secondary service-shortcut"):""}<section class="panel spend-balance"><div class="row"><div><div class="caption">Ваш баланс</div><div class="big accent">${balance(g().cash)}</div></div>${chip("Демо")}</div><div class="row spend-available"><span class="caption">Доступно к снятию за визит</span><strong>${units(spendAvailable())}</strong></div></section>
  <div class="filters offer-filters">${["Все","Шоу","Ресторан","Услуги"].map(f=>`<button class="${f===state.offerFilter?"selected":""}" data-action="offer-filter" data-filter="${f}">${f}</button>`).join("")}</div>
  <div class="offers-grid">${list.map(offerCard).join("")}</div><p class="note">Предложения, стоимость и списание — демонстрационные. Реальный заказ не создаётся.</p></div>`
+}
+// Demonstration-only acquired services, isolated by guest and reset on reload.
+const acquiredServices=guests.map(()=>[]);
+const myServices=()=>acquiredServices[state.guest];
+function serviceList(){
+ const list=myServices();
+ openSheet("Мои услуги",`<p>Здесь находятся демонстрационные подтверждения после списания ВУ.</p>${list.length?`<div class="service-list">${list.slice().reverse().map(v=>`<button class="service-list-item" data-action="service-open" data-id="${v.id}"><span class="service-list-icon">✦</span><span><strong>${v.title}</strong><small>Демо-подтверждение · ${units(v.price)}</small></span><b>›</b></button>`).join("")}</div>`:'<div class="panel"><strong>Пока нет полученных услуг</strong><p>После демо-списания подтверждение появится здесь.</p></div>'}<p class="note">Данные существуют только в текущем сеансе. Реальных заказов и услуг не создаётся.</p>${button("Закрыть","close","btn secondary")}`);
+}
+function serviceDetail(id){
+ const v=myServices().find(x=>x.id===id);if(!v)return;
+ openSheet("Подтверждение услуги",`<div class="service-ticket"><span class="service-ticket-label">B&V · ДЕМО-ПОДТВЕРЖДЕНИЕ</span><strong>${v.title}</strong><span>За кэшбэк · ${units(v.price)}</span><div class="service-ticket-code"><small>Пример идентификатора</small><b>${v.code}</b></div></div><div class="service-how"><h3>Как воспользоваться</h3><div><span>1</span><p>Откройте раздел «Мои услуги» в профиле.</p></div><div><span>2</span><p>Выберите подтверждение и покажите его сотруднику клуба.</p></div><div><span>3</span><p>Уточните у сотрудника доступность и условия предоставления услуги.</p></div></div><p class="note">Это только демонстрация: код недействителен, заказ или бронирование не созданы. Подтверждение исчезнет после обновления страницы.</p><div class="stack">${button("Все мои услуги","service-list","btn secondary")}${button("Закрыть","close","btn secondary")}</div>`);
 }
 function offerSheet(id){
  let o=offers.find(x=>x.id===id);if(!o)return;
  let can=o.price<=spendAvailable();
  state.pendingOffer=can?id:null;
- openSheet(o.title,`<div class="offer-sheet-cover offer-cover ${o.tone}"><span class="offer-brand">B&V</span><span class="offer-mark" aria-hidden="true">${o.mark}</span><span class="offer-category">${o.category}</span></div><p>${o.desc}</p><div class="panel offer-detail"><div class="row"><span class="label">Стоимость</span><strong class="value accent">${units(o.price)}</strong></div><div class="row"><span class="caption">Ваш баланс</span><strong>${units(g().cash)}</strong></div><div class="row"><span class="caption">Доступно к снятию за визит</span><strong>${units(spendAvailable())}</strong></div>${can?`<div class="row"><span class="caption">После списания</span><strong>${units(g().cash-o.price)}</strong></div>`:""}</div>${can?`<p class="note">Это демонстрационное списание. Реальный заказ или бронирование не создаются.</p>${button("Подтвердить списание","redeem","btn",'data-id="'+id+'"')}`:`<p class="note">Недостаточно ВУ кэшбэка или исчерпан лимит за визит.</p>${button("Выбрать другое предложение","close","btn secondary")}`}`)
+ let reason=g().cash<o.price?`Недостаточно ${units(o.price-g().cash)} на балансе.`:`Доступный лимит снятия за визит меньше стоимости предложения.`;
+ openSheet(o.title,`<div class="offer-sheet-cover offer-cover ${o.tone}"><span class="offer-brand">B&V</span><span class="offer-mark" aria-hidden="true">${o.mark}</span><span class="offer-category">${o.category}</span></div><p>${o.desc}</p><div class="panel offer-detail"><div class="row"><span class="label">Стоимость</span><strong class="value accent">${units(o.price)}</strong></div><div class="row"><span class="caption">Ваш баланс</span><strong>${units(g().cash)}</strong></div><div class="row"><span class="caption">Доступно к снятию за визит</span><strong>${units(spendAvailable())}</strong></div>${can?`<div class="row"><span class="caption">После списания</span><strong>${units(g().cash-o.price)}</strong></div>`:""}</div>${can?`<div class="service-before"><strong>Что вы получите</strong><p>Демо-подтверждение «${o.title}» появится в профиле в разделе «Мои услуги». Его можно открыть и показать сотруднику клуба.</p></div><p class="note">Это демонстрационный сценарий. Реальный заказ, бронирование и право на услугу не создаются.</p>${button("Подтвердить списание","redeem","btn",'data-id="'+id+'"')}`:`<p class="note">${reason}</p>${button("Выбрать другое предложение","close","btn secondary")}`}`)
 }
 function redeem(id){
  let o=offers.find(x=>x.id===id);
@@ -1632,10 +1677,11 @@ function redeem(id){
  state.pendingOffer=null;
  if(g().initialCash===undefined)g().initialCash=g().cash;
  g().cash-=o.price;g().spent=(g().spent||0)+o.price;
+ const n=myServices().length+1,v={id:'svc-'+n,title:o.title,price:o.price,code:'DEMO-'+String(n).padStart(4,'0')};myServices().push(v);
  render();
- openSheet("Списание выполнено",`<div class="redeem-success"><div class="success-circle">✓</div><h3>${o.title}</h3><div class="big accent">−${units(o.price)}</div><p>Демонстрационное списание</p></div><div class="panel"><div class="caption">Новый баланс</div><div class="value">${units(g().cash)}</div><div class="caption" style="margin-top:8px">Доступно к снятию за визит: ${units(spendAvailable())}</div></div><p>Баланс в прототипе обновлён. Реальный заказ не создан.</p>${button("Готово","close","btn")}`)
+ openSheet("Списание выполнено",`<div class="redeem-success"><div class="success-circle">✓</div><h3>${o.title}</h3><div class="big accent">−${units(o.price)}</div><p>Демонстрационное списание</p></div><div class="panel"><div class="caption">Новый баланс</div><div class="value">${units(g().cash)}</div><div class="caption" style="margin-top:8px">Доступно к снятию за визит: ${units(spendAvailable())}</div></div><div class="service-before"><strong>Демо-подтверждение готово</strong><p>Оно находится в разделе «Профиль → Мои услуги». В рабочей версии его можно будет предъявить сотруднику клуба.</p></div><p class="note">Реальный заказ или бронирование не созданы. Подтверждение недействительно и исчезнет после обновления страницы.</p><div class="stack">${button("Открыть подтверждение","service-open","btn",`data-id="${v.id}"`)}${button("Готово","close","btn secondary")}</div>`)
 }
-function rulesPage(){return title("Правила клуба")+`<div class="panel rules"><h3>Клубная карта</h3><p>Тип карты определяет размер постоянной скидки на бар, ресторан и кальян. В кабинете отображается ваш действующий статус и все доступные типы карт.</p><h3>Уровень обслуживания</h3><p>Со второго посещения действуют привилегии XS–XXXL. Первый визит по промокоду бесплатный; для активации промокода необходимо получить карту.</p><h3>Кэшбэк</h3><p>Кэшбэк отображается в ВУ и начисляется через 24 часа после последнего визита. Без новых посещений сгорает 25% через 15 дней, 50% через 30, 75% через 45, 100% через 60 дней — от первоначального баланса.</p><h3>Условия использования</h3><p>Лимит кэшбэка и доступные привилегии зависят от вашего уровня обслуживания. Дополнительные условия предоставления такси требуется уточнить у клуба.</p></div>`}
+function rulesPage(){return title("Правила клуба")+`<div class="panel rules"><h3>Клубная карта</h3><p>Тип карты определяет размер скидки на бар, ресторан и паровые коктейли. В кабинете отображается ваш действующий статус и все доступные типы карт.</p><h3>Уровень обслуживания</h3><p>Со второго посещения действуют привилегии XS–XXXL. Первый визит по промокоду бесплатный; для активации промокода необходимо получить карту.</p><h3>Кэшбэк</h3><p>Кэшбэк отображается в ВУ и начисляется через 24 часа после последнего визита. Без новых посещений сгорает 25% через 15 дней, 50% через 30, 75% через 45, 100% через 60 дней — от первоначального баланса.</p><h3>Условия использования</h3><p>Лимит кэшбэка и доступные привилегии зависят от вашего уровня обслуживания. Дополнительные условия предоставления такси требуется уточнить у клуба.</p></div>`}
 // Secret Club — interactive demo. All progress and rewards are isolated per demo guest.
 const quests=[
  {id:"monday",name:"Тайна понедельника",desc:"Посетите клуб в понедельник",long:"Начните неделю красиво: посетите клуб в понедельник и предъявите клубную карту. Демонстрационное предложение раз в неделю.",mark:"☾",tone:"midnight",steps:["Визит в понедельник подтверждён"],rewardType:"vu",reward:500},
@@ -1651,6 +1697,21 @@ const quests=[
 ];
 quests.forEach(q=>q.goal=q.steps.length);
 const questReward=q=>q.rewardLabel||units(q.reward);
+// Descriptive demo conditions; real eligibility, dates and event confirmation need club rules.
+const questTerms={
+ monday:{time:"Каждый понедельник",period:"Один раз в неделю · демонстрация",where:"Посещение и клубная карта",note:"Время начала и окончания клубной ночи уточняется."},
+ tuesday:{time:"Каждый вторник",period:"Во время визита · демонстрация",where:"Визит и блюдо участвующей категории",note:"Участие блюд и срок подарка определяет клуб."},
+ wednesday:{time:"Каждая среда",period:"Во время визита · демонстрация",where:"Визит и условие по заказу",note:"Категории и порог заказа устанавливает клуб."},
+ three_nights:{time:"4 недели",period:"Три визита за 4 недели · демонстрация",where:"Понедельник — среда",note:"Не более одного визита за клубную ночь. Начало периода уточняется."},
+ return:{time:"Срок приглашения",period:"По персональному приглашению · демонстрация",where:"Понедельник — среда",note:"Период отсутствия и срок приглашения определяет клуб."},
+ encore:{time:"7 дней после визита",period:"7 дней после первого визита · демонстрация",where:"Повторный визит: понедельник — среда",note:"Точка начала срока и участвующие клубы уточняются."},
+ duet:{time:"Срок уточняется",period:"Даты определяет клуб · демонстрация",where:"Первый визит друга: понедельник — среда",note:"Правила подтверждения нового гостя определяет клуб."},
+ route:{time:"За один визит",period:"Две категории за один визит · демонстрация",where:"Понедельник — среда",note:"Список участвующих категорий определяет клуб."},
+ secret_time:{time:"Часы уточняются",period:"Ночной интервал устанавливает клуб · демонстрация",where:"Понедельник — среда",note:"Точное время, часовой пояс и клубы участия будут указаны в условиях."},
+ series:{time:"Календарный месяц",period:"Три этапа за календарный месяц · демонстрация",where:"Понедельник, затем вторник или среда",note:"Порог заказа и время окончания клубной ночи уточняются."}
+};
+const questStatus=q=>isClaimed("quest",q.id)?"Награда получена":completedQuest(q)?"Награда готова":questProgress(q)>0?"В процессе":"Доступен";
+
 const showNames=["Velvet Nights","Midnight Revue","Rouge Cabaret","Noir Symphony","Golden Encore"];
 const tests=[
  {id:"persona",name:"Кто вы в мире ночи?",desc:"Откройте свой клубный образ",tone:"persona",mark:"♔",reward:700,kind:"persona",questions:[
@@ -1710,11 +1771,11 @@ function gameHeader(){
  </section>`;
 }
 function questCard(q){
- const p=questProgress(q),done=completedQuest(q),claimed=isClaimed("quest",q.id);
+ const p=questProgress(q),claimed=isClaimed("quest",q.id),term=questTerms[q.id];
  return `<button class="game-quest-card ${claimed?"claimed":""}" data-action="game-quest" data-id="${q.id}">
  <span class="game-art ${q.tone}" aria-hidden="true"><span>${q.mark}</span></span>
- <span class="game-quest-info"><span class="game-quest-title">${q.name}</span><span class="game-quest-desc">${q.desc}</span>
- ${gameProgress(p,q.goal)}<span class="game-quest-bottom"><span>${claimed?"✓ Награда получена":done?"Награда готова":p+" из "+q.goal}</span><b>${claimed?"✓":questReward(q)}</b></span></span>
+ <span class="game-quest-info"><span class="game-quest-title">${q.name}</span><span class="game-quest-desc">${q.desc}</span><span class="quest-meta"><span class="quest-status ${claimed?"done":""}">${questStatus(q)}</span><span class="quest-period">${term.time}</span></span>
+ ${gameProgress(p,q.goal)}<span class="game-quest-bottom"><span>${p} из ${q.goal} · демо</span><b>${questReward(q)}</b></span></span>
  <span class="game-chevron" aria-hidden="true">›</span></button>`;
 }
 function gameTests(){
@@ -1725,7 +1786,7 @@ function gameBadges(){
  return `<div class="game-section-heading"><h2>Ваша коллекция</h2><p>${unlockedBadges()} из ${badgeDefs.length} достижений открыто</p></div>${gameProgress(unlockedBadges(),badgeDefs.length)}<div class="game-badges">${badgeDefs.map(b=>`<button class="game-badge ${b.ok()?"unlocked":"locked"}" data-action="game-badge" data-id="${b.id}"><span class="game-emblem" aria-hidden="true">${b.mark}</span><strong>${b.title}</strong><small>${b.ok()?"Открыто":"Закрыто"}</small></button>`).join("")}</div><p class="note game-note">Нажмите на достижение, чтобы узнать условие открытия.</p>`;
 }
 function gameLobby(){
- return `<div class="game-screen">${gameHeader()}<div class="game-section-heading"><h2>Ваши квесты</h2><p>Выберите задание и следите за прогрессом</p></div><div class="game-quest-list">${quests.map(questCard).join("")}</div><p class="note game-note">Демонстрационная игра: прохождение и ВУ обновляются внутри прототипа, реальные начисления не производятся.</p></div>`;
+ return `<div class="game-screen">${gameHeader()}<div class="game-section-heading"><h2>Ваши квесты</h2><p>Условия и сроки — примеры для демонстрации</p></div><div class="game-quest-list">${quests.map(questCard).join("")}</div><p class="note game-note">Демонстрационная игра: прохождение и ВУ обновляются внутри прототипа, реальные начисления не производятся.</p></div>`;
 }
 function questDetail(id){
  const q=quests.find(x=>x.id===id);if(!q)return gameLobby();
@@ -1733,7 +1794,7 @@ function questDetail(id){
  let interactive=`<div class="game-section-heading"><h2>Шаги квеста</h2><p>Для демонстрации отметьте выполненные условия вручную. В реальном кабинете их подтверждает система клуба.</p></div><div class="game-check-list">${q.steps.map((name,i)=>button(`<span class="game-check-mark">${steps[i]?"✓":"+"}</span><span>${name}</span><small>${steps[i]?"Выполнено":"Отметить"}</small>`,"game-step","game-check "+(steps[i]?"done":""),`data-id="${id}" data-index="${i}" ${steps[i]?"disabled":""}`)).join("")}</div>`;
  if(done&&!claimed)interactive+=q.rewardType==="choice"?`<div class="game-feedback success">Задание выполнено. Выберите подарок:</div><div class="stack">${button("Получить коктейль","game-claim","btn",`data-id="${id}" data-choice="mocktail"`)}${button("Получить десерт","game-claim","btn secondary",`data-id="${id}" data-choice="dessert"`)}</div>`:`<div class="game-feedback success">Задание выполнено. Заберите свою награду!</div>${button("Получить награду","game-claim","btn",`data-id="${id}"`)}`;
  if(claimed)interactive+=`<div class="game-feedback success">✓ Награда уже получена в демо-режиме.</div>`;
- return `<div class="game-screen game-detail">${gameBack()}<section class="game-detail-hero ${q.tone}"><span class="game-detail-seal">${q.mark}</span><h1>${q.name}</h1><p>${q.long}</p></section><section class="game-task-panel"><div class="row"><div><div class="caption">Награда за прохождение</div><strong class="game-reward">${questReward(q)}</strong></div><span class="game-state-pill">${claimed?"Получена":done?"Выполнено":"В процессе"}</span></div>${gameProgress(progress,q.goal)}<div class="row caption"><span>Прогресс</span><strong>${progress} из ${q.goal}</strong></div></section>${interactive}</div>`;
+ return `<div class="game-screen game-detail">${gameBack()}<section class="game-detail-hero ${q.tone}"><span class="game-detail-seal">${q.mark}</span><h1>${q.name}</h1><p>${q.long}</p></section><section class="game-task-panel"><div class="row"><div><div class="caption">Награда за прохождение</div><strong class="game-reward">${questReward(q)}</strong></div><span class="game-state-pill">${questStatus(q)}</span></div>${gameProgress(progress,q.goal)}<div class="row caption"><span>Прогресс</span><strong>${progress} из ${q.goal}</strong></div></section><section class="panel quest-terms"><h2>Срок и условия</h2><div class="quest-term-row"><span>Когда</span><strong>${questTerms[q.id].time}</strong></div><div class="quest-term-row"><span>Период</span><strong>${questTerms[q.id].period}</strong></div><div class="quest-term-row"><span>Условия</span><strong>${questTerms[q.id].where}</strong></div><p>${questTerms[q.id].note}</p><p class="note">Все сроки и условия демонстрационные. Реальные предложения клуба могут отличаться.</p></section>${interactive}</div>`;
 }
 function demoQuestClaim(q,choice){
  if(!completedQuest(q)||isClaimed("quest",q.id))return;
@@ -1814,8 +1875,8 @@ function profilePage(){
  return title('Профиль')+`<div class="profile-screen">
  <section class="profile-hero" aria-label="Данные гостя"><div class="profile-hero-top"><div class="profile-avatar">${g().initial}</div><div class="profile-identity"><span class="profile-overline">B&V MEMBERS CLUB</span><h2>${escapeHtml(g().name)}</h2><span class="profile-member-date">В клубе с ${d.since} года</span></div></div><div class="profile-status"><span>${c().en}</span><span>Уровень ${g().card+1} · ${l().name}</span></div></section>
  <section class="panel profile-panel"><div class="row profile-panel-head"><h2 class="section-title">Личные данные</h2>${button(profileIcon('edit')+'<span>Изменить</span>','profile-edit','profile-edit-btn')}</div><dl class="profile-data"><div><dt>Имя</dt><dd>${escapeHtml(g().name)}</dd></div><div><dt>Телефон</dt><dd>${profilePhone()}</dd></div><div><dt>Электронная почта</dt><dd>${escapeHtml(d.email)||'Не указана'}</dd></div><div><dt>Дата рождения</dt><dd>${profileBirthday()}</dd></div><div><dt>Последний визит</dt><dd>${g().last}</dd></div></dl></section>
- <section class="panel profile-panel"><h2 class="section-title profile-panel-title">Мой статус</h2><div class="profile-links">${profileRow('card','Клубная карта',c().en,'electronic')}${profileRow('card','Номер карты','•••• '+g().no,'electronic')}${profileRow('level','Уровень среднего чека',l().name,'go','data-page="levels"')}${profileRow('cash','Доступный кэшбэк',units(g().cash),'go','data-page="cash"')}</div><div class="profile-rates"><div><span>Постоянная скидка</span><strong>${c().pct}%</strong></div><div><span>Начисление кэшбэка</span><strong>${l().pct}%</strong></div></div></section>
- <section class="panel profile-panel"><h2 class="section-title profile-panel-title">Мои возможности</h2><div class="profile-links">${profileRow('gift','Мои подарки',activeGifts().length+' доступно','gift-list')}</div></section>
+ <section class="panel profile-panel"><h2 class="section-title profile-panel-title">Мой статус</h2><div class="profile-links">${profileRow('card','Клубная карта',c().en,'electronic')}${profileRow('card','Номер карты','•••• '+g().no,'electronic')}${profileRow('level','Уровень среднего чека',l().name,'go','data-page="levels"')}${profileRow('cash','Доступный кэшбэк',units(g().cash),'go','data-page="cash"')}</div><div class="profile-rates"><div><span>Скидка на бар, ресторан и паровые коктейли</span><strong>${c().pct}%</strong></div><div><span>Начисление кэшбэка</span><strong>${l().pct}%</strong></div></div></section>
+ <section class="panel profile-panel"><h2 class="section-title profile-panel-title">Мои возможности</h2><div class="profile-links">${profileRow('gift','Мои подарки',activeGifts().length+' доступно','gift-list')}${profileRow('card','Мои услуги',String(myServices().length),'service-list')}</div></section>
  <section class="panel profile-panel"><h2 class="section-title profile-panel-title">Настройки</h2><div class="profile-links">${profileRow('bell','Уведомления','','profile-notifications')}${profileRow('rules','Правила клуба','','go','data-page="rules"')}${profileRow('switch','Сменить демо-гостя','','demo')}</div></section>
  </div>`;
 }
@@ -1834,6 +1895,8 @@ function closeSheet(){state.pendingOffer=null;sheetBack.classList.remove("open")
 function go(p){if(p==="spend"&&state.page!=="spend"){state.spendFrom=state.page;state.offerFilter="Все";}state.pendingOffer=null;closeSheet();state.page=p;state.card=g().card;state.level=g().level;render(true)}
 function showDemo(){openSheet("Демо-профили",`<p>Проверьте, как мобильный кабинет меняется в зависимости от статуса гостя.</p>${guests.map((x,i)=>`<button class="scenario ${state.guest===i?"selected":""}" data-action="guest" data-index="${i}"><div class="row"><b>${x.name}</b>${chip(cards[x.card].en+" · "+levels[x.level].name,i===state.guest)}</div><small>Кэшбэк ${units(x.cash)} · уровень ${levels[x.level].name}</small>${x.expiryHidden?'<span class="demo-event-label">Событие · без таймера сгорания</span>':""}</button>`).join("")}`)}
 document.addEventListener("click",e=>{let b=e.target.closest("button");if(!b)return;if(b.dataset.modeSelect){state.mode=b.dataset.modeSelect;go("home");return}let a=b.dataset.action;if(!a)return;let i=Number(b.dataset.index);if(gameAction(a,b,i))return;switch(a){
+ case "service-list":serviceList();break;
+ case "service-open":serviceDetail(b.dataset.id);break;
  case "gift-list":giftList();break;
  case "gift-open":openGift(b.dataset.id);break;
  case "gift-reveal":{const v=myGifts().find(x=>x.id===b.dataset.id);if(v&&giftAvailable(v)){v.revealed=true;openGift(v.id)}break;}
@@ -1860,6 +1923,14 @@ document.addEventListener("click",e=>{let b=e.target.closest("button");if(!b)ret
  case "guest":state.guest=i;state.pendingOffer=null;state.offerFilter="Все";state.level=g().level;state.card=g().card;closeSheet();render(true);break;
  case "electronic":openSheet("Моя клубная карта",`<div style="margin-top:15px">${cardVisual(c(),true)}</div><p>Карта № •••• ${g().no}. В рабочем кабинете здесь будет уникальный идентификатор гостя для предъявления сотруднику клуба. Прототип не содержит действительного QR-кода.</p>${button("Закрыть","close","btn")}`);break;
  case "benefit":{let v=benefits(levels[Number(b.dataset.level)]).find(x=>x.key===b.dataset.key);if(!v)break;openSheet(v.title,`<div style="margin-top:12px">${chip(v.ok?"Доступно на выбранном уровне":"Доступно: "+v.req,v.ok)}</div><p>${v.detail}</p>${button("Закрыть","close","btn")}`);break}
+ case "explain-card":openSheet("Клубная карта",`<div class="info-sheet"><span class="info-sheet-label">ВАША КАРТА</span><strong>${c().en}</strong><div class="info-sheet-fact"><span>Скидка на бар, ресторан и паровые коктейли</span><b>${c().pct}%</b></div></div><p>Клубная карта определяет размер скидки на бар, ресторан и паровые коктейли. Размер кэшбэка и доступные привилегии зависят от вашего уровня среднего чека.</p>${button("Понятно","close","btn")}`);break;
+ case "explain-level":openSheet("Уровень среднего чека",`<div class="info-sheet"><span class="info-sheet-label">ВАШ УРОВЕНЬ</span><strong>${l().name}</strong><div class="info-sheet-fact"><span>Начисление кэшбэка</span><b>${l().pct}%</b></div></div><p>Уровень среднего чека определяет процент кэшбэка, лимит его снятия и доступные привилегии. Скидка на бар, ресторан и паровые коктейли зависит от вашей клубной карты.</p><div class="stack">${goButton("Посмотреть уровни","levels","btn")}${button("Понятно","close","btn secondary")}</div>`);break;
+ case "explain-expiry":{
+  if(!showsExpiry())break;
+  const date=new Intl.DateTimeFormat("ru-RU",{day:"numeric",month:"long",year:"numeric",hour:"2-digit",minute:"2-digit",timeZone:"Europe/Moscow"}).format(new Date(demoExpiryAt));
+  const original=g().initialCash??g().cash,calculated=Math.round(original*.25),loss=expiryLoss();
+  openSheet("Ближайшее сгорание",`<div class="info-sheet"><span class="info-sheet-label">ЕСЛИ НЕ БУДЕТ НОВОГО ВИЗИТА</span><strong>${units(loss)}</strong><div class="info-sheet-fact"><span>Плановая дата · Москва</span><b style="font-size:15px;text-align:right">${date}</b></div></div><p>К ближайшему сгоранию предусмотрено 25% от начального баланса — ${units(original)}. Показанная сумма не превышает ваш текущий баланс.</p>${loss<calculated?`<p>Расчётные 25% — ${units(calculated)}; с учётом текущего баланса показано ${units(loss)}.</p>`:""}<p>Сгорание показано при условии, что нового визита не будет. Как изменится срок после посещения, уточните у клуба.</p><p class="note">Демонстрационные данные: дата и расчёт в прототипе не связаны с системой лояльности.</p><div class="stack">${goButton("Потратить кэшбэк","spend","btn")}${button("Понятно","close","btn secondary")}</div>`);
+  break;}
  case "profile":go("profile");break;
  case "profile-edit":profileEdit();break;
  case "profile-notifications":profileNotifications();break;
